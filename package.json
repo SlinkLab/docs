@@ -10,37 +10,28 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/sitemap": "3.7.4",
-    "@astrojs/starlight": "0.42.6",
+    "@astrojs/sitemap": "3.7.7",
+    "@astrojs/starlight": "0.43.2",
     "@astrojs/starlight-tailwind": "5.0.0",
-    "@tailwindcss/vite": "^4.3.3",
-    "astro": "7.4.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "7.5.0",
     "class-variance-authority": "^0.7.1",
-    "sharp": "^0.35.5",
-    "tailwind-merge": "^3.7.0",
-    "tailwindcss": "^4.3.3"
+    "sharp": "^0.35.6",
+    "tailwind-merge": "^3.7.3",
+    "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
     "@iconify-json/lets-icons": "^1.2.2",
-    "@iconify-json/material-symbols": "^1.2.95",
-    "@iconify-json/material-symbols-light": "^1.2.96",
+    "@iconify-json/material-symbols": "^1.2.102",
+    "@iconify-json/material-symbols-light": "^1.2.103",
     "@iconify-json/mdi": "^1.2.3",
-    "@iconify-json/solar": "^1.2.13",
-    "@tailwindcss/postcss": "^4.3.3",
+    "@iconify-json/solar": "^1.2.18",
+    "@tailwindcss/postcss": "^4.3.5",
     "astro-icon": "^1.2.0",
-    "prettier": "^3.9.10"
+    "prettier": "^3.10.2"
   },
   "resolutions": {
-    "axios": "^1.20.0",
-    "devalue": "^5.9.4",
-    "follow-redirects": "^1.16.1",
-    "form-data": "^4.0.6",
-    "mdast-util-to-hast": "^13.2.1",
-    "postcss": "^8.5.29",
-    "yaml": "^2.9.1",
-    "tar": "^7.5.22",
-    "js-yaml": "^4.3.2",
-    "source-map-js": "^1.2.2",
-    "postcss-selector-parser": "^7.1.6"
+    "undici": "^8.12.2",
+    "css-what": "^8.1.0"
   }
 }
